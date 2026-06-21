@@ -1,7 +1,7 @@
 import chef3Img from "../assets/chef3.png";
 import bushelImg from "../assets/BRUSHES.png";
 import vector1Img from "../assets/Vector1.png";
-import spiceimg from "../assets/Spice.png";
+import spiceimg from "../assets/spice.png";
 import vector2img from "../assets/Vector2.png"
 
 const ingredientGroups = [
